@@ -41,9 +41,29 @@ footer {
   border: 1px solid var(--xs-lilac);
 }
 
-.xs-card {
+.xs-card,
+.accordion-item,
+.accordion-button,
+.form-control {
   background-color: var(--xs-surface);
+  color: var(--xs-text);
+  border-color: var(--xs-border);
+}
+
+.xs-card {
   backdrop-filter: blur(10px);
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: rgba(126, 34, 206, 0.28);
+  color: #ffffff;
+  box-shadow: none;
+}
+
+.accordion-button:focus,
+.form-control:focus {
+  border-color: var(--xs-lilac);
+  box-shadow: 0 0 0 0.2rem rgba(192, 132, 252, 0.2);
 }
 
 .xs-hero {
@@ -121,4 +141,38 @@ footer {
   background-color: rgba(192, 132, 252, 0.14);
   border-color: var(--xs-lilac);
   color: #fff;
+}
+
+.accordion,
+.accordion-item,
+.accordion-button {
+  width: 100%;
+}
+
+.accordion-button {
+  gap: 0.75rem;
+  text-align: left;
+}
+
+.accordion-body .badge {
+  white-space: normal;
+  text-align: left;
+  line-height: 1.4;
+  max-width: 100%;
+}
+
+@media (max-width: 575.98px) {
+  #expandAllRules,
+  #collapseAllRules {
+    flex: 1 1 0;
+  }
+
+  .accordion-button {
+    padding: 0.85rem 1rem;
+    font-size: 0.98rem;
+  }
+
+  .accordion-body {
+    padding: 0.9rem 1rem;
+  }
 }
