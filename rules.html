@@ -39,22 +39,23 @@
         </p>
       </div>
 
-      <div class="row g-4">
-        <div class="card border p-3 mb-4">
+<div class="row g-4">
+        <div class="col-12">
+          <div class="card border p-3 xs-card">
             <div class="row g-2 align-items-center">
-            <div class="col-md-7">
+              <div class="col-md-7">
                 <input type="search" id="ruleSearch" class="form-control" placeholder="Поиск по правилам: X-Ray, чат, суд, PvP..." />
-            </div>
-            <div class="col-md-5 d-flex gap-2 justify-content-md-end">
+              </div>
+              <div class="col-md-5 d-flex flex-wrap gap-2 justify-content-md-end">
                 <button type="button" class="btn btn-outline-light btn-sm" id="expandAllRules">Развернуть всё</button>
                 <button type="button" class="btn btn-outline-light btn-sm" id="collapseAllRules">Свернуть всё</button>
+              </div>
             </div>
-            </div>
+          </div>
         </div>
 
-        <div class="col-lg-8">
+        <div class="col-12">
           <div class="accordion" id="rulesAcc">
-
             <div class="accordion-item xs-rule-item">
               <h2 class="accordion-header">
                 <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#r1">
